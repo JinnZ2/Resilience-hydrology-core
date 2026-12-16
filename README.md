@@ -205,7 +205,7 @@ and a dead battery, and is more useful for it.
 
 ## License
 
-MIT for code, CC-BY-SA 4.0 for documentation. Use it, modify it, share it — just
+CC0 1.0 Universal for code and documentation. Use it, modify it, share it — just
 don't blame us if it breaks.
 
 
