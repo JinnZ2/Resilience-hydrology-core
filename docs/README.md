@@ -56,4 +56,4 @@ We need:
 
 ## License
 
-CC-BY-SA 4.0 - share and adapt freely
+CC0 1.0 Universal - share and adapt freely
