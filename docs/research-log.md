@@ -921,6 +921,11 @@ Carried forward. Each names what would close it.
   system on the strength of this repository, those figures need reading at
   source, and the cost and lifetime of the sorbent — neither of which is
   modelled — need adding.
+
+NEWER WORK 2026-12-29: Alawadhi, Rampal, Ahn & Yaghi, JACS 148(47):51464-51471, doi:10.1021/jacs.6c14381 · 2026-12-02 · ABSTRACT
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: Peer-reviewed field benchmark for the device side of O17's gap: 185 mL per kg MOF per day at RH_avg 12.4% (46.7 ± 1.5 mL/day whole device, off-grid passive solar, Arabian Desert field trial; 660 mL/kg/day in the lab). Per-kg basis, so it does not settle the 10x per-area gap above by itself; it gives the first refereed field anchor for the low-humidity regime this project cares about. O17's wording above is kept as written.
+
 - ~~**O18 — Which project is this?**~~ **CLOSED 2026-08-21, Round 7.** Both,
   explicitly: `build-dew.md` for cool humid sites, `build-sorbent.md` for hot dry
   ones, and `build-guide.md` as a chooser keyed to pre-dawn humidity. Kept struck

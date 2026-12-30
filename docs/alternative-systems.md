@@ -91,6 +91,10 @@ Two sourced numbers do not reconcile, and this document does not pick a winner:
 | Energy: 1 m² solar thermal (0.72 kWh/day) ÷ 1–3 kWh/L | 240–720 mL/m²/day |
 | Device: published sorbent performance at low humidity | 5,500 mL/m²/day |
 
+NEWER WORK 2026-12-29: Alawadhi, Rampal, Ahn & Yaghi, "An Autonomous Off-Grid MOF Water Harvester for Extreme Arabian Desert Conditions" · JACS 148(47):51464-51471 · doi:10.1021/jacs.6c14381 · 2026-12-02 · ABSTRACT (open abstract page)
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: Peer-reviewed field number for low-humidity passive harvesting: near Al-Muzahmiyya, Saudi Arabia, at RH_avg 12.4% and T_avg 20.5 °C, an off-grid passively-heated MOF (disc-stack, Al-furan MOF) harvester produced 46.7 ± 1.5 mL/day whole-device, equal to 185 mL per kg MOF per day in the field (660 mL/kg/day in the lab chamber). Not directly comparable to the 5,500 mL/m²/day blog figure above: that number is per sorbent area and blog-sourced, this one is per kg of MOF and peer-reviewed; the two can only be reconciled with the sorbent loading per area, which neither source states. The blog figure is kept as written; treat it as flagged (O17 already flags it), not replaced. Read depth ABSTRACT; full text not read.
+
 About a **10× gap**. Plausible explanations: the published devices use a solar
 aperture larger than their sorbent area; they run several adsorb/desorb cycles
 per day; or the 1–3 kWh/L figure does not describe those particular systems.
